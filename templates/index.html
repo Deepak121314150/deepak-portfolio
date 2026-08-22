@@ -1,411 +1,906 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Deepak's Portfolio</title>
 
-    <meta name="google-site-verification" content="x4_2mFaWejEUltvBdT7pd_yn0BjjG0oknk5ETxY_quU" />
+    <meta charset="UTF-8">
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <meta name="google-site-verification" content="x4_2mFaWejEUltvBdT7pd_yn0BjjG0oknk5ETxY_quU" />
-    
+    <title>Deepak Kumar | ECE Portfolio</title>
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification"
+          content="x4_2mFaWejEUltvBdT7pd_yn0BjjG0oknk5ETxY_quU">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
 </head>
+
+
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
 
-        <div class="logo">Deepak Kumar</div>
+<!-- =========================
+     NAVIGATION BAR
+========================= -->
 
-        <div class="nav-links">
-            <a href="#">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#internship">Internship</a>
-            <a href="#contact">Contact</a>
-        </div>
+<nav>
 
-    </nav>
+    <div class="logo">
+        Deepak Kumar
+    </div>
+
+    <div class="nav-links">
+
+        <a href="#">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#education">Education</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#internship">Internship</a>
+
+        <a href="#contact">Contact</a>
+
+    </div>
+
+</nav>
 
 
-    <!-- Hero Section -->
-    <section class="hero">
 
-        <img src="{{ url_for('static', filename='profile.jpg') }}"
-             alt="Deepak Profile Photo"
-             class="profile-photo">
+<!-- =========================
+     HERO SECTION
+========================= -->
 
-        <h1>Hello, I'm <span>Deepak Kumar</span> 👋</h1>
+<section class="hero">
 
-        <h2>
-    <span id="typing-text"></span>
-</h2>
+    <img
+        src="{{ url_for('static', filename='profile.jpg') }}"
+        alt="Deepak Kumar Profile Photo"
+        class="profile-photo"
+    >
+
+    <h1>
+        Hello, I'm
+        <span>Deepak Kumar</span> 👋
+    </h1>
+
+
+    <!-- Typing Animation Text -->
+
+    <h2>
+        <span id="typing-text"></span>
+    </h2>
+
+
+    <p>
+        ECE student at DIT University, Dehradun with interests in
+        Embedded Systems, IoT, Digital Electronics, FPGA Design
+        and Digital Communication.
+    </p>
+
+
+    <!-- Hero Buttons -->
+
+    <a href="#projects"
+       class="btn">
+
+        View My Projects
+
+    </a>
+
+
+    <a href="#internship"
+       class="btn secondary-btn">
+
+        My Internship
+
+    </a>
+
+
+    <a href="/resume"
+       class="btn"
+       target="_blank">
+
+        View Resume
+
+    </a>
+
+
+    <!-- Social Links -->
+
+    <div class="social-links">
+
+        <a
+            href="https://www.linkedin.com/in/deepak-kumar-84b305326"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn">
+
+            LinkedIn
+
+        </a>
+
+
+        <a
+            href="https://github.com/Deepak121314150"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn">
+
+            GitHub
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     ABOUT SECTION
+========================= -->
+
+<section id="about"
+         class="about">
+
+    <h2>
+        About Me
+    </h2>
+
+
+    <div class="about-card">
 
         <p>
-            ECE student at DIT University, Dehradun with interests in
-            Embedded Systems, IoT, Digital Electronics, FPGA Design
-            and Digital Communication.
+            I am a motivated Electronics and Communication Engineering
+            student at DIT University, Dehradun.
         </p>
 
-        <a href="#projects" class="btn">
-            View My Projects
-        </a>
 
-        <a href="#internship" class="btn secondary-btn">
-            My Internship
-        </a>
-
-        <a href="/resume" class="btn" target="_blank">
-            View Resume
-        </a>
-
-        <div class="social-links">
-
-            <a href="https://www.linkedin.com/in/deepak-kumar-84b305326"
-               target="_blank"
-               class="social-btn">
-                LinkedIn
-            </a>
-
-            <a href="https://github.com/Deepak121314150"
-               target="_blank"
-               class="social-btn">
-                GitHub
-            </a>
-
-        </div>
-
-    </section>
+        <p>
+            I am interested in Embedded Systems, IoT,
+            Digital Electronics, FPGA Design and
+            Digital Communication.
+        </p>
 
 
-    <!-- About Section -->
-    <section id="about" class="about">
+        <p>
+            I enjoy working on hardware-based projects
+            and learning new technologies through
+            practical implementation.
+        </p>
 
-        <h2>About Me</h2>
+    </div>
 
-        <div class="about-card">
+</section>
 
-            <p>
-                I am a motivated Electronics and Communication Engineering
-                student at DIT University, Dehradun.
-            </p>
 
-            <p>
-                I am interested in Embedded Systems, IoT, Digital Electronics,
-                FPGA Design and Digital Communication.
-            </p>
 
-            <p>
-                I enjoy working on hardware-based projects and learning
-                new technologies through practical implementation.
-            </p>
+<!-- =========================
+     EDUCATION SECTION
+========================= -->
 
-        </div>
+<section id="education"
+         class="education">
 
-    </section>
+    <h2>
+        Education
+    </h2>
 
-    <!-- Education Section -->
-<section id="education" class="education">
-
-    <h2>Education</h2>
 
     <div class="education-container">
 
-        <div class="education-card">
-            <h3>B.Tech – Electronics & Communication Engineering Batch 2024 - 2028</h3>
-            <h4>DIT University, Dehradun</h4>
-            <p>Currently pursuing B.Tech in Electronics & Communication Engineering.</p>
-        </div>
+
+        <!-- B.Tech -->
 
         <div class="education-card">
-            <h3>Class 12th</h3>
-            <h4>St. Pauls Senior Secondary School, Rampur, Uttar Pradesh</h4>
-            <p>Completed Senior Secondary Education in 2023.</p>
-        </div>
-
-        <div class="education-card">
-            <h3>Class 10th</h3>
-            <h4>St. Pauls Senior Secondary School, Rampur, Uttar Pradesh</h4>
-            <p>Completed Secondary Education in 2021.</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-
-        <h2>My Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <h3>Programming</h3>
-                <p>C Programming | Embedded C | Python</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Embedded Systems</h3>
-                <p>Arduino | ESP32 | NodeMCU | Sensor Interfacing</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>FPGA & Digital Design</h3>
-                <p>Verilog HDL | FPGA | Digital Electronics</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Tools</h3>
-                <p>AMD Vivado | MATLAB | Proteus | Arduino IDE</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>IoT</h3>
-                <p>ThingSpeak | IoT Sensors | Wireless Communication</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Communication</h3>
-                <p>BPSK | Digital Modulation | Digital Communication</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-
-        <h2>My Projects</h2>
-
-        <div class="projects-container">
-
-            <div class="project-card">
-
-                <h3>Wireless Underwater Communication System</h3>
-
-                <p>
-                    Designed and studied a wireless underwater communication
-                    system for transmitting information through water using
-                    wireless communication techniques.
-                </p>
-
-                <span>
-                    Wireless Communication | Underwater Communication | Electronics
-                </span>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <h3>Line Follower Robot</h3>
-
-                <p>
-                    Designed and developed an autonomous line follower
-                    robot using sensors and motor control techniques.
-                </p>
-
-                <span>
-                    Arduino | IR Sensors | Motors
-                </span>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <h3>BPSK Modulator Using FPGA</h3>
-
-                <p>
-                    Designed and implemented a Binary Phase Shift Keying
-                    modulator using Verilog HDL on a Xilinx Zynq-7000 FPGA.
-                </p>
-
-                <span>
-                    Verilog HDL | Vivado | FPGA
-                </span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Internship Section -->
-    <section id="internship" class="internship">
-
-        <h2>Internship Experience</h2>
-
-        <div class="internship-card">
 
             <h3>
-                Defence Electronics Applications Laboratory (DEAL), DRDO
+                B.Tech – Electronics & Communication Engineering
             </h3>
 
             <h4>
-                Summer Intern – Digital Communication & FPGA
+                Batch 2024 - 2028
+            </h4>
+
+            <h4>
+                DIT University, Dehradun
             </h4>
 
             <p>
-                Studied and analyzed digital modulation techniques with
-                primary focus on Binary Phase Shift Keying (BPSK).
+                Currently pursuing B.Tech in
+                Electronics & Communication Engineering.
             </p>
-
-            <p>
-                Designed and simulated a BPSK Modulator using Verilog HDL
-                and implemented the design on the Xilinx Zynq-7000 (ZC706)
-                FPGA Development Board using AMD Vivado Design Suite.
-            </p>
-
-            <div class="internship-tags">
-
-                <span>BPSK</span>
-                <span>Verilog HDL</span>
-                <span>Vivado</span>
-                <span>FPGA</span>
-
-            </div>
 
         </div>
 
-    </section>
 
 
-    <!-- Contact Section -->
-<section id="contact" class="contact">
+        <!-- Class 12 -->
 
-    <h2>Contact Me</h2>
+        <div class="education-card">
 
-    <p>
-        Feel free to contact me for internships, projects or
-        technical opportunities.
-    </p>
+            <h3>
+                Class 12th
+            </h3>
 
-    <div class="contact-info">
+            <h4>
+                St. Pauls Senior Secondary School,
+                Rampur, Uttar Pradesh
+            </h4>
 
-        <p>
-            📧 <strong>Email:</strong>
-            <a href="mailto:deepakk18550@gmail.com">
-                deepakk18550@gmail.com
-            </a>
-        </p>
+            <p>
+                Completed Senior Secondary Education
+                in 2023.
+            </p>
 
-        <p>
-            💼 <strong>LinkedIn:</strong>
-            <a href="https://www.linkedin.com/in/deepak-kumar-84b305326"
-               target="_blank">
-                View LinkedIn Profile
-            </a>
-        </p>
+        </div>
 
-        <p>
-            💻 <strong>GitHub:</strong>
-            <a href="https://github.com/Deepak121314150"
-               target="_blank">
-                View GitHub Profile
-            </a>
-        </p>
 
-        <p>
-            📍 <strong>Location:</strong>
-            Dehradun, Uttarakhand
-        </p>
+
+        <!-- Class 10 -->
+
+        <div class="education-card">
+
+            <h3>
+                Class 10th
+            </h3>
+
+            <h4>
+                St. Pauls Senior Secondary School,
+                Rampur, Uttar Pradesh
+            </h4>
+
+            <p>
+                Completed Secondary Education
+                in 2021.
+            </p>
+
+        </div>
+
 
     </div>
 
 </section>
 
-    <!-- Footer -->
-    <footer>
+
+
+<!-- =========================
+     SKILLS SECTION
+========================= -->
+
+<section id="skills"
+         class="skills">
+
+    <h2>
+        My Skills
+    </h2>
+
+
+    <div class="skills-container">
+
+
+        <!-- Programming -->
+
+        <div class="skill-card">
+
+            <h3>
+                Programming
+            </h3>
+
+            <p>
+                C Programming |
+                Embedded C |
+                Python
+            </p>
+
+        </div>
+
+
+
+        <!-- Embedded Systems -->
+
+        <div class="skill-card">
+
+            <h3>
+                Embedded Systems
+            </h3>
+
+            <p>
+                Arduino |
+                ESP32 |
+                NodeMCU |
+                Sensor Interfacing
+            </p>
+
+        </div>
+
+
+
+        <!-- FPGA -->
+
+        <div class="skill-card">
+
+            <h3>
+                FPGA & Digital Design
+            </h3>
+
+            <p>
+                Verilog HDL |
+                FPGA |
+                Digital Electronics
+            </p>
+
+        </div>
+
+
+
+        <!-- Tools -->
+
+        <div class="skill-card">
+
+            <h3>
+                Tools
+            </h3>
+
+            <p>
+                AMD Vivado |
+                MATLAB |
+                Proteus |
+                Arduino IDE
+            </p>
+
+        </div>
+
+
+
+        <!-- IoT -->
+
+        <div class="skill-card">
+
+            <h3>
+                IoT
+            </h3>
+
+            <p>
+                ThingSpeak |
+                IoT Sensors |
+                Wireless Communication
+            </p>
+
+        </div>
+
+
+
+        <!-- Communication -->
+
+        <div class="skill-card">
+
+            <h3>
+                Communication
+            </h3>
+
+            <p>
+                BPSK |
+                Digital Modulation |
+                Digital Communication
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     PROJECTS SECTION
+========================= -->
+
+<section id="projects"
+         class="projects">
+
+    <h2>
+        My Projects
+    </h2>
+
+
+    <div class="projects-container">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
+
+            <h3>
+                IR Wireless Underwater Communication System
+            </h3>
+
+            <p>
+                Developed an IR wireless underwater communication
+                system for transmitting information through water,
+                including signal demodulation and real-time
+                data monitoring.
+            </p>
+
+            <span>
+                IR Communication |
+                Underwater Communication |
+                ThingSpeak |
+                Electronics
+            </span>
+
+        </div>
+
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-card">
+
+            <h3>
+                Line Follower Robot
+            </h3>
+
+            <p>
+                Designed and developed an autonomous line follower
+                robot using Arduino UNO, IR sensors and motor
+                control techniques.
+            </p>
+
+            <span>
+                Arduino |
+                IR Sensors |
+                Motor Driver |
+                Robotics
+            </span>
+
+        </div>
+
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+            <h3>
+                BPSK Modulator Using FPGA
+            </h3>
+
+            <p>
+                Designed and simulated a Binary Phase Shift Keying
+                modulator using Verilog HDL and implemented the
+                design on Xilinx Zynq-7000 FPGA.
+            </p>
+
+            <span>
+                Verilog HDL |
+                AMD Vivado |
+                FPGA |
+                BPSK
+            </span>
+
+        </div>
+
+
+
+        <!-- PROJECT 4 -->
+
+        <div class="project-card">
+
+            <h3>
+                Smart Agriculture Management System
+            </h3>
+
+            <p>
+                Developed an IoT-based smart agriculture system
+                for monitoring soil moisture, temperature,
+                rainfall and light intensity with automatic
+                irrigation and solar panel tracking.
+            </p>
+
+            <span>
+                IoT |
+                Sensors |
+                Automatic Irrigation |
+                Solar Tracking
+            </span>
+
+        </div>
+
+
+
+        <!-- PROJECT 5 -->
+
+        <div class="project-card">
+
+            <h3>
+                FIR Low Pass Filter Design
+            </h3>
+
+            <p>
+                Designed and simulated an FIR low-pass filter
+                in MATLAB using the window method and analyzed
+                its frequency response.
+            </p>
+
+            <span>
+                MATLAB |
+                DSP |
+                FIR Filter |
+                Signal Processing
+            </span>
+
+        </div>
+
+
+
+        <!-- PROJECT 6 -->
+
+        <div class="project-card">
+
+            <h3>
+                IoT Sensor Training Project
+            </h3>
+
+            <p>
+                Simulated IoT-based sensor circuits in Proteus
+                to practice sensor interfacing and
+                embedded-system simulation.
+            </p>
+
+            <span>
+                Proteus |
+                IoT |
+                Sensors |
+                Embedded Systems
+            </span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     INTERNSHIP SECTION
+========================= -->
+
+<section id="internship"
+         class="internship">
+
+    <h2>
+        Internship Experience
+    </h2>
+
+
+    <div class="internship-card">
+
+        <h3>
+            Defence Electronics Applications Laboratory
+            (DEAL), DRDO
+        </h3>
+
+
+        <h4>
+            Summer Intern – Digital Communication & FPGA
+        </h4>
+
 
         <p>
-            © 2026 Deepak. All Rights Reserved.
+            Studied and analyzed digital modulation techniques
+            with primary focus on Binary Phase Shift Keying
+            (BPSK).
         </p>
 
-    </footer>
 
-    <script>
+        <p>
+            Designed and simulated a BPSK Modulator using
+            Verilog HDL and implemented the design on the
+            Xilinx Zynq-7000 (ZC706) FPGA Development Board
+            using AMD Vivado Design Suite.
+        </p>
+
+
+        <div class="internship-tags">
+
+            <span>BPSK</span>
+
+            <span>Verilog HDL</span>
+
+            <span>AMD Vivado</span>
+
+            <span>FPGA</span>
+
+            <span>Xilinx Zynq-7000</span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     CONTACT SECTION
+========================= -->
+
+<section id="contact"
+         class="contact">
+
+    <h2>
+        Contact Me
+    </h2>
+
+
+    <p>
+        Feel free to contact me for internships,
+        projects or technical opportunities.
+    </p>
+
+
+    <div class="contact-info">
+
+
+        <!-- Email -->
+
+        <p>
+
+            📧 <strong>Email:</strong>
+
+            <a href="mailto:deepakk18550@gmail.com">
+
+                deepakk18550@gmail.com
+
+            </a>
+
+        </p>
+
+
+
+        <!-- LinkedIn -->
+
+        <p>
+
+            💼 <strong>LinkedIn:</strong>
+
+            <a
+                href="https://www.linkedin.com/in/deepak-kumar-84b305326"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                View LinkedIn Profile
+
+            </a>
+
+        </p>
+
+
+
+        <!-- GitHub -->
+
+        <p>
+
+            💻 <strong>GitHub:</strong>
+
+            <a
+                href="https://github.com/Deepak121314150"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                View GitHub Profile
+
+            </a>
+
+        </p>
+
+
+
+        <!-- Location -->
+
+        <p>
+
+            📍 <strong>Location:</strong>
+
+            Dehradun, Uttarakhand
+
+        </p>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        © 2026 Deepak Kumar. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+
+<!-- =========================
+     SCROLL ANIMATION
+========================= -->
+
+<script>
+
     const revealElements = document.querySelectorAll(
-        '.about, .skills, .projects, .education, .internship, .contact'
+        '.about, .education, .skills, .projects, .internship, .contact'
     );
 
+
     revealElements.forEach(element => {
+
         element.classList.add('reveal');
+
     });
 
+
     const observer = new IntersectionObserver(
+
         (entries) => {
+
             entries.forEach(entry => {
+
                 if (entry.isIntersecting) {
+
                     entry.target.classList.add('show');
+
                 }
+
             });
+
         },
+
         {
             threshold: 0.15
         }
+
     );
 
+
     revealElements.forEach(element => {
+
         observer.observe(element);
+
     });
+
 </script>
 
+
+
+<!-- =========================
+     TYPING ANIMATION
+========================= -->
+
 <script>
-    const typingText = document.getElementById("typing-text");
+
+    const typingText =
+        document.getElementById("typing-text");
+
 
     const texts = [
+
         "Electronics & Communication Engineer",
+
         "FPGA & Verilog Enthusiast",
+
         "Embedded Systems Enthusiast",
+
+        "IoT Enthusiast",
+
         "Digital Communication Enthusiast"
+
     ];
 
+
     let textIndex = 0;
+
     let charIndex = 0;
+
     let deleting = false;
+
 
     function typeEffect() {
 
-        const currentText = texts[textIndex];
+
+        const currentText =
+            texts[textIndex];
+
 
         if (!deleting) {
+
+
             typingText.textContent =
-                currentText.substring(0, charIndex + 1);
+                currentText.substring(
+                    0,
+                    charIndex + 1
+                );
+
 
             charIndex++;
 
+
             if (charIndex === currentText.length) {
+
+
                 deleting = true;
-                setTimeout(typeEffect, 1500);
+
+
+                setTimeout(
+                    typeEffect,
+                    1500
+                );
+
+
                 return;
+
             }
+
 
         } else {
 
+
             typingText.textContent =
-                currentText.substring(0, charIndex - 1);
+                currentText.substring(
+                    0,
+                    charIndex - 1
+                );
+
 
             charIndex--;
 
+
             if (charIndex === 0) {
+
+
                 deleting = false;
-                textIndex = (textIndex + 1) % texts.length;
+
+
+                textIndex =
+                    (textIndex + 1) %
+                    texts.length;
+
             }
+
         }
 
-        setTimeout(typeEffect, deleting ? 50 : 80);
+
+        setTimeout(
+            typeEffect,
+            deleting ? 50 : 80
+        );
+
     }
 
+
     typeEffect();
+
 </script>
 
 
