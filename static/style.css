@@ -1001,3 +1001,40 @@ nav {
 .education {
     background-color: #f4f7fb;
 }
+/* =========================
+   FORCE DARK EDUCATION
+========================= */
+
+.education {
+    background: #050816 !important;
+    color: white !important;
+}
+
+.education h2 {
+    color: white !important;
+}
+
+.education-card {
+    background: #111827 !important;
+    color: white !important;
+    border: 1px solid rgba(59, 130, 246, 0.45) !important;
+}
+
+.education-card h3 {
+    color: #3b82f6 !important;
+}
+
+.education-card h4 {
+    color: #cbd5e1 !important;
+}
+
+.education-card p {
+    color: #d1d5db !important;
+}
+
+.education-card:hover {
+    border-color: #60a5fa !important;
+    box-shadow:
+        0 0 20px rgba(59, 130, 246, 0.35),
+        0 0 40px rgba(59, 130, 246, 0.15);
+}
