@@ -1038,3 +1038,14 @@ nav {
         0 0 20px rgba(59, 130, 246, 0.35),
         0 0 40px rgba(59, 130, 246, 0.15);
 }
+/* Remove section white lines */
+
+.about,
+.education,
+.skills,
+.projects,
+.internship,
+.contact {
+    border-top: none !important;
+    border-bottom: none !important;
+}
