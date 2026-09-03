@@ -1766,3 +1766,170 @@ body {
 
     text-shadow: 0 0 18px rgba(96, 165, 250, 0.25);
 }
+/* =========================================
+   FINAL LIGHT MODE
+========================================= */
+
+body.light-mode {
+    background: #f5f7fb !important;
+    color: #111827 !important;
+}
+
+
+/* Navbar */
+
+body.light-mode nav {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e7eb !important;
+}
+
+body.light-mode .logo {
+    color: #111827 !important;
+}
+
+body.light-mode .nav-links a {
+    color: #111827 !important;
+}
+
+body.light-mode .nav-links a:hover {
+    color: #2563eb !important;
+}
+
+
+/* Hero */
+
+body.light-mode .hero {
+    background: #f5f7fb !important;
+    color: #111827 !important;
+}
+
+body.light-mode .hero h1 {
+    color: #111827 !important;
+}
+
+body.light-mode .hero h1 span {
+    color: #2563eb !important;
+}
+
+body.light-mode .hero h2 {
+    color: #2563eb !important;
+}
+
+body.light-mode .hero p {
+    color: #4b5563 !important;
+}
+
+
+/* All section backgrounds */
+
+body.light-mode .about,
+body.light-mode .education,
+body.light-mode .skills,
+body.light-mode .projects,
+body.light-mode .internship {
+    background: #f5f7fb !important;
+}
+
+
+/* Section headings */
+
+body.light-mode .about h2,
+body.light-mode .education h2,
+body.light-mode .skills h2,
+body.light-mode .projects h2,
+body.light-mode .internship h2 {
+    color: #111827 !important;
+}
+
+
+/* Cards */
+
+body.light-mode .about-card,
+body.light-mode .education-card,
+body.light-mode .skill-card,
+body.light-mode .project-card,
+body.light-mode .internship-card {
+    background: rgba(255, 255, 255, 0.85) !important;
+
+    color: #111827 !important;
+
+    border: 1px solid #dbeafe !important;
+
+    box-shadow:
+        0 10px 30px rgba(15, 23, 42, 0.08) !important;
+}
+
+
+/* Card headings */
+
+body.light-mode .education-card h3,
+body.light-mode .skill-card h3,
+body.light-mode .project-card h3,
+body.light-mode .internship-card h3 {
+    color: #2563eb !important;
+}
+
+
+/* Card subtitle */
+
+body.light-mode .education-card h4,
+body.light-mode .internship-card h4 {
+    color: #374151 !important;
+}
+
+
+/* Card paragraph */
+
+body.light-mode .about-card p,
+body.light-mode .education-card p,
+body.light-mode .skill-card p,
+body.light-mode .project-card p,
+body.light-mode .internship-card p {
+    color: #4b5563 !important;
+}
+
+
+/* Project tags */
+
+body.light-mode .project-card span {
+    color: #4b5563 !important;
+}
+
+
+/* Internship tags */
+
+body.light-mode .internship-tags span {
+    background: #eff6ff !important;
+    color: #2563eb !important;
+
+    border: 1px solid #bfdbfe !important;
+}
+
+
+/* Contact */
+
+body.light-mode .contact {
+    background: #eaf2ff !important;
+    color: #111827 !important;
+}
+
+body.light-mode .contact h2 {
+    color: #111827 !important;
+}
+
+body.light-mode .contact > p {
+    color: #4b5563 !important;
+}
+
+body.light-mode .contact-info strong {
+    color: #111827 !important;
+}
+
+
+/* Footer */
+
+body.light-mode footer {
+    background: #ffffff !important;
+    color: #374151 !important;
+    border-top: 1px solid #e5e7eb;
+}
