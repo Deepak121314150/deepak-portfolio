@@ -24,10 +24,7 @@
 <body>
 
 
-<!-- ==================================
-     NAVIGATION BAR
-================================== -->
-
+<!-- Navigation Bar -->
 <nav>
 
     <div class="logo">
@@ -37,18 +34,16 @@
     <div class="nav-links">
 
         <a href="#home">Home</a>
-
         <a href="#about">About</a>
-
         <a href="#education">Education</a>
-
         <a href="#skills">Skills</a>
-
         <a href="#projects">Projects</a>
-
         <a href="#internship">Internship</a>
-
         <a href="#contact">Contact</a>
+
+        <button id="theme-toggle" class="theme-toggle" type="button">
+            🌙
+        </button>
 
     </div>
 
@@ -914,6 +909,264 @@
 
 </script>
 
+<!-- =========================================
+     PARTICLE BACKGROUND
+========================================= -->
+
+<canvas id="particle-canvas"></canvas>
+
+
+<script>
+
+    /* =====================================
+       PARTICLE SYSTEM
+    ===================================== */
+
+    const canvas =
+        document.getElementById("particle-canvas");
+
+    const ctx =
+        canvas.getContext("2d");
+
+
+    let particles = [];
+
+    const particleCount = 70;
+
+
+    function resizeCanvas() {
+
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+    }
+
+
+    window.addEventListener(
+        "resize",
+        resizeCanvas
+    );
+
+
+    resizeCanvas();
+
+
+    function createParticles() {
+
+        particles = [];
+
+        for (let i = 0; i < particleCount; i++) {
+
+            particles.push({
+
+                x: Math.random() * canvas.width,
+
+                y: Math.random() * canvas.height,
+
+                size: Math.random() * 2 + 1,
+
+                speedX:
+                    (Math.random() - 0.5) * 0.6,
+
+                speedY:
+                    (Math.random() - 0.5) * 0.6
+
+            });
+
+        }
+
+    }
+
+
+    createParticles();
+
+
+    function drawParticles() {
+
+        ctx.clearRect(
+            0,
+            0,
+            canvas.width,
+            canvas.height
+        );
+
+
+        const isLight =
+            document.body.classList.contains(
+                "light-mode"
+            );
+
+
+        const particleColor =
+            isLight
+                ? "rgba(37, 99, 235, 0.55)"
+                : "rgba(96, 165, 250, 0.65)";
+
+
+        const lineColor =
+            isLight
+                ? "rgba(37, 99, 235, 0.10)"
+                : "rgba(59, 130, 246, 0.15)";
+
+
+        /* Draw particles */
+
+        particles.forEach(particle => {
+
+            ctx.beginPath();
+
+            ctx.arc(
+                particle.x,
+                particle.y,
+                particle.size,
+                0,
+                Math.PI * 2
+            );
+
+            ctx.fillStyle = particleColor;
+
+            ctx.fill();
+
+
+            particle.x += particle.speedX;
+
+            particle.y += particle.speedY;
+
+
+            /* Wrap around */
+
+            if (particle.x < 0)
+                particle.x = canvas.width;
+
+            if (particle.x > canvas.width)
+                particle.x = 0;
+
+            if (particle.y < 0)
+                particle.y = canvas.height;
+
+            if (particle.y > canvas.height)
+                particle.y = 0;
+
+        });
+
+
+        /* Connect nearby particles */
+
+        for (let i = 0; i < particles.length; i++) {
+
+            for (let j = i + 1; j < particles.length; j++) {
+
+                const dx =
+                    particles[i].x -
+                    particles[j].x;
+
+                const dy =
+                    particles[i].y -
+                    particles[j].y;
+
+                const distance =
+                    Math.sqrt(
+                        dx * dx +
+                        dy * dy
+                    );
+
+
+                if (distance < 120) {
+
+                    ctx.beginPath();
+
+                    ctx.moveTo(
+                        particles[i].x,
+                        particles[i].y
+                    );
+
+                    ctx.lineTo(
+                        particles[j].x,
+                        particles[j].y
+                    );
+
+                    ctx.strokeStyle =
+                        lineColor;
+
+                    ctx.lineWidth = 1;
+
+                    ctx.stroke();
+
+                }
+
+            }
+
+        }
+
+
+        requestAnimationFrame(
+            drawParticles
+        );
+
+    }
+
+
+    drawParticles();
+
+
+
+    /* =====================================
+       DARK / LIGHT MODE
+    ===================================== */
+
+    const themeToggle =
+        document.getElementById(
+            "theme-toggle"
+        );
+
+
+    const savedTheme =
+        localStorage.getItem(
+            "portfolio-theme"
+        );
+
+
+    if (savedTheme === "light") {
+
+        document.body.classList.add(
+            "light-mode"
+        );
+
+        themeToggle.textContent = "☀️";
+
+    }
+
+
+    themeToggle.addEventListener(
+        "click",
+        () => {
+
+            document.body.classList.toggle(
+                "light-mode"
+            );
+
+
+            const isLight =
+                document.body.classList.contains(
+                    "light-mode"
+                );
+
+
+            themeToggle.textContent =
+                isLight ? "☀️" : "🌙";
+
+
+            localStorage.setItem(
+                "portfolio-theme",
+                isLight
+                    ? "light"
+                    : "dark"
+            );
+
+        }
+    );
+
+</script>
 
 </body>
 
