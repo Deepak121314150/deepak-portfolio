@@ -1933,3 +1933,14 @@ body.light-mode footer {
     color: #374151 !important;
     border-top: 1px solid #e5e7eb;
 }
+/* Contact heading in Light Mode */
+body.light-mode .contact h2 {
+    color: #111827 !important;
+    -webkit-text-fill-color: #111827 !important;
+}
+
+/* Contact heading in Dark Mode */
+body:not(.light-mode) .contact h2 {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
